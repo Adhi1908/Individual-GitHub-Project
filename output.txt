@@ -1,0 +1,6 @@
+Enter a positive number: 145
+5! = 120
+4! = 24
+1! = 1
+Sum of factorials = 145
+145 is a Strong Number.
