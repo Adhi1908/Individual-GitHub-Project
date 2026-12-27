@@ -1,0 +1,41 @@
+Strong Number (Sum of Factorials of Digits) Checker
+Registration number 2601100CSE0012
+Programming language C
+
+Purpose
+Check whether a positive integer equals the sum of the factorials of its digits.
+
+Input
+One positive integer that fits in a long long.
+
+Variables
+- long long num       Stores the original number.
+- long long temp      Holds the digits still to be processed.
+- int digit           Stores the last digit of temp.
+- long long fact      Stores the factorial of the current digit.
+- long long sumFact   Stores the running sum of the factorials.
+- int k               Counts from 1 to digit in the factorial loop.
+
+How the program works
+1. Read num and reject values less than or equal to zero.
+2. Copy num into temp and start sumFact at 0.
+3. Extract the last digit using temp % 10.
+4. Set fact to 1 and multiply it by each integer from 1 to digit.
+5. Print the factorial and add it to sumFact.
+6. Divide temp by 10 using integer division. Repeat steps 3 to 6 until temp is 0.
+7. Print the sum. If sumFact equals num, the number is a Strong Number.
+
+Example run
+Enter a positive number: 145
+5! = 120
+4! = 24
+1! = 1
+Sum of factorials = 145
+145 is a Strong Number.
+
+Edge cases and limits
+- The program processes digits from right to left.
+- A zero digit contributes 1 because the factorial loop leaves fact at 1.
+- For a 64-bit long long, the sum is at most 19 x 9! = 6,894,720.
+- The program assumes valid integer input. It does not check whether scanf
+  succeeded or safely reject numbers outside the long long range.
